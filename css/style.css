@@ -1,0 +1,184 @@
+:root{
+    --color_primario:red;
+    --color_secundario:red;
+}
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(/imag/empanadas-colombianas-gustavo-petro.jpg);
+    background-size: cover;
+    margin-top: 259px;
+    background-position: center;
+    
+
+}
+
+.encabezado{
+    border: 1px solid rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color_primario);
+    align-items: center;
+    position: fixed;
+    top: 0%;
+}
+.encabezado-imagen{
+    width: 20%;
+
+}
+
+.encabezado-imagen-logo{
+    width: 100%;
+}
+
+.encabezado-titulo{
+    width: 50%;
+    text-align: center;  
+}
+
+.encabezado-menu{
+
+    width: 30%;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+}
+
+.encabezado-menu-lista{
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    
+} 
+
+.encabezado-menu-lista-Item{
+    list-style: none;
+    display: flex;
+
+
+}
+
+.encabezado-menu-lista-Item:hover{
+    border: 1px solid rgb(0, 0, 0);
+    background-color: aqua;
+    font-size: 20px;
+}
+
+.g{
+    text-align: center;
+}
+
+
+
+.main-body{
+    border: 1px solid green;
+    margin: 3px;
+}
+
+.main-body-section{
+
+    margin: 3px;
+    display: flex;
+
+
+}
+
+.main-body-section-titulo{
+    margin: 3px;
+    width: 50%;
+    text-align: center;
+
+}
+
+.main-body-section-parrafo{
+    margin: 3px;
+    width: 50%;
+    text-align: justify;
+}
+.main-body-section2{
+    border: 1px solid purple;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.main-body-section2-formato{
+    border: 1px solid red;
+    margin: 3px;
+    width: 33.3%;
+
+}
+.main-body-section2-contenido{
+    border: 1px solid blue;
+    margin: 3px;
+    width: 33.3%;
+
+
+}
+.main-body-section2-listas{
+    border: 1px solid yellow;
+    margin: 3px;
+    width: 33.3%;
+
+
+}
+.main-body-section2-listas-ol{
+   box-sizing: border-box; 
+   margin-left: 15%;
+   padding: 0px;
+
+
+}
+.main-body-section2-listas-ul{
+   box-sizing: border-box; 
+   margin-left: 15%;
+   padding: 0px;
+}
+
+
+td{
+    border: 2px solid rgb(0, 0, 0);
+}
+
+
+.tabla{
+    display: flex;
+   justify-self: center;
+
+    
+}
+.td2{
+    text-align: center;
+}
+.t1{
+    background-color: yellow;
+}
+
+
+
+
+.facebook{
+    position: sticky;
+    top: 500px;
+    margin-left: 96%;
+}
+.butom2{
+    height: 60px;
+    width: 60px;
+    border-radius: 60px;
+    box-shadow: 4px 3px 25px 4px rgb(8, 94, 255);
+}
+.butom2:hover{
+    background-color: #fff;
+    transform: scale(1.1);
+}
+.footer-sectio{
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+    font-style: italic;
+    font-size: 3em;
+}

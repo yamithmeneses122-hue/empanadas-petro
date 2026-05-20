@@ -1,0 +1,677 @@
+
+body{
+    background-color: yellow;
+}
+
+/* punto de quiebre ara pantallas pequeñas xs*/
+@media screen and (max-width: 255px){
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+        body::before{
+        content: "";
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background-image: url(https://fondosmil.co/fondo/80209.png);
+        z-index: -1;
+        position: fixed;
+        background-size: cover;
+        background-position: center;
+        filter: blur(1px);
+    }
+    .xs-1{
+        width: 8.333%;
+    }
+    .xs-2{
+        width: 16.66%;
+    }
+    .xs-3{
+        width:25% ;
+    }
+    .xs-4{
+        width: 33.33%;
+
+    }
+    .xs-5{
+        width: 43.666%;
+    }
+    .xs-6{
+        width: 50%;
+
+    }
+    .xs-7{
+        width: 58.33%;
+
+    }
+    .xs-8{
+        width: 66.66%;
+
+    }
+    .xs-9{
+        width: 75%;
+
+    }
+    .xs-10{
+        width: 83.33%;
+
+    }
+    .xs-11{
+        width: 91.66.33%;
+
+    }
+    .xs-12{
+        width: 100%;
+
+    }
+    h1{
+        color:rgb(255, 255, 255);
+        box-shadow: 2px 3px 5px 3px gray inset;
+
+    }
+
+    img{
+        background-color: aquamarine;
+        width: 100%;
+        box-shadow: 2px 3px 5px 3px gray;
+
+    }
+    nav{
+        background-color: rgb(255, 255, 255);
+        
+    }
+    ul{
+        list-style: none;
+        border: none;
+
+    }
+    button{
+        background-color: rgb(8, 39, 211);
+        border-radius: 15px;
+        color: #fff;
+        box-shadow: 2px 3px 5px 3px gray;
+    }
+    button :hover{
+        background-color: blue;
+        transform: scale(1.3);
+
+    }
+    main{
+        color: #fff;
+    }
+    .h1-article-main{
+        color: #fff;
+    }
+    .article-main1{
+
+        margin-top: 8%;
+    }
+    footer{
+        margin-top: 15%;
+        color: #ffffff;
+        width: 100%;
+        height: 5vh;
+        text-align: center;
+        font-size: 1rem;
+        margin-left: 0%;
+        background-color: #000000;
+    }
+    
+}
+
+/* punto de quiebre ara pantallas S*/ 
+@media screen and (min-width: 256px)and (max-width: 767px){
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+    body::before{
+        content: "";
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background-image: url(https://images5.alphacoders.com/137/1372162.jpeg);
+        z-index: -1;
+        position: fixed;
+        background-size: cover;
+        background-position: center;
+        filter: blur(px);
+    }
+    .s-1{
+        width: 8.333%;
+    }
+    .s-2{
+        width: 16.66%;
+    }
+    .s-3{
+        width:25% ;
+    }
+    .s-4{
+        width: 33.33%;
+
+    }
+    .s-5{
+        width: 43.666%;
+    }
+    .s-6{
+        width: 50%;
+
+    }
+    .s-7{
+        width: 58.33%;
+
+    }
+    .s-8{
+        width: 66.66%;
+
+    }
+    .s-9{
+        width: 75%;
+
+    }
+    .s-10{
+        width: 83.33%;
+
+    }
+    .s-11{
+        width: 91.66.33%;
+
+    }
+    .s-12{
+        width: 100%;
+
+    }
+    h1{
+        color:rgb(0, 0, 0);
+        text-shadow: 2px 5px 3px gray;
+        margin-left: 2%;
+        text-align: center;
+        margin: auto;
+    }
+    .section1{
+        display: flex;
+    }
+    button{
+        background-color: rgb(136, 8, 211);
+        border-radius: 15px;
+        color: #fff;
+        box-shadow: 2px 3px 5px 3px rgb(48, 7, 58);
+    }
+    button :hover{
+        background-color: rgb(136, 8, 211);
+        transform: scale(1.3);
+        
+
+    }
+    nav{
+        text-shadow: 2px 5px 3px rgb(10, 20, 77);
+        color: #fff;
+    }
+    img{
+        content: url();
+        box-shadow: 2px 3px 5px 3px gray;
+    
+
+    }
+    main{
+        color: #fff;
+    }
+    .h1-article-main{
+        color: #fff;
+    }
+    .article-main1{
+
+        margin-top: 8%;
+    }
+    footer{
+        margin-top: 15%;
+        color: #ffffff;
+        width: 100%;
+        height: 5vh;
+        text-align: center;
+        font-size: 1rem;
+        margin-left: 0%;
+        background-color: #000000;
+    }
+    
+
+    
+    
+}
+
+/* punto de quiebre ara pantallas M*/
+@media screen and (min-width: 768px)and (max-width: 1000px){
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+    body::before{
+        content: "";
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background-image: url(https://images5.alphacoders.com/137/1372162.jpeg);
+        z-index: -1;
+        position: fixed;
+        background-size: cover;
+        background-position: center;
+        filter: blur(px);
+    }
+    .m-1{
+        width: 8.333%;
+    }
+    .m-2{
+        width: 16.66%;
+    }
+    .m-3{
+        width:25% ;
+    }
+    .m-4{
+        width: 33.33%;
+
+    }
+    .m-5{
+        width: 43.666%;
+    }
+    .m-6{
+        width: 50%;
+
+    }
+    .m-7{
+        width: 58.33%;
+
+    }
+    .m-8{
+        width: 66.66%;
+
+    }
+    .m-9{
+        width: 75%;
+
+    }
+    .m-10{
+        width: 83.33%;
+
+    }
+    .m-11{
+        width: 91.66.33%;
+
+    }
+    .m-12{
+        width: 100%;
+
+    }
+    h1{
+        color:rgb(0, 0, 0);
+        text-align: center;
+        text-shadow: 2px 5px 3px rgb(110, 110, 110);
+
+    }
+    .section1{
+        display: flex;
+    }
+    .section2{
+        display: flex;
+    }
+    button{
+        background-color: rgb(136, 8, 211);
+        border-radius: 15px;
+        height: 4vh;
+        margin: auto;
+        color: #fff;
+        box-shadow: 2px 3px 5px 3px rgb(183, 123, 252);
+    }
+    img{
+        content: url(https://i.pinimg.com/originals/30/0e/6e/300e6e507474256208b28b75995d3f21.jpg);
+        width: 100%;
+        height: 15vh;
+        box-shadow: 2px 3px 5px 3px rgb(73, 6, 94);
+
+    }
+    main{
+        color: #fff;
+    }
+    .h1-article-main{
+        color: #fff;
+    }
+    .article-main1{
+        text-align: center;
+        margin-top: 8%;
+    }
+    footer{
+        margin-top: 25%;
+        color: #ffffff;
+        width: 100%;
+        height: 5vh;
+        text-align: center;
+        font-size: 1rem;
+        margin-left: 0%;
+        background-color: #000000;
+    }
+}
+
+/* punto de quiebre ara pantallas L*/
+@media screen and (min-width: 1001px)and (max-width: 1465px){
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+    body::before{
+        content: "";
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background-image: url(https://wallpapercave.com/wp/wp11163143.jpg);
+        z-index: -1;
+        position: fixed;
+        background-size: cover;
+        background-position: center;
+        filter: blur(px);
+    }
+    .l-1{
+        width: 8.333%;
+    }
+    .l-2{
+        width: 16.66%;
+    }
+    .l-3{
+        width:25% ;
+    }
+    .l-4{
+        width: 33.33%;
+
+    }
+    .l-5{
+        width: 43.666%;
+    }
+    .l-6{
+        width: 50%;
+
+    }
+    .l-7{
+        width: 58.33%;
+
+    }
+    .l-8{
+        width: 66.66%;
+
+    }
+    .l-9{
+        width: 75%;
+
+    }
+    .l-10{
+        width: 83.33%;
+
+    }
+    .l-11{
+        width: 91.66.33%;
+
+    }
+    .l-12{
+        width: 100%;
+
+    }
+
+    h1{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #000000;
+        
+    }
+    header{
+        display: flex;
+    }
+    .section1{
+        display: flex;
+    }
+    .section2{
+        display: flex;
+
+    }
+    nav{
+        width: 70%;
+        display: flex;
+        color: #000000;
+        
+    }
+    .ul-section2{
+        width: 100%;
+        height: 100%;
+        margin-top: 0%;
+        display: flex;
+        justify-content: space-evenly;
+        list-style: none;
+        align-items: center;
+    }
+    button{
+        background-color: rgb(17, 132, 226);
+        border-radius: 15px;
+        width: 50%;
+        height: 30%;
+        margin: auto;
+        color: #fff;
+        box-shadow: 2px 3px 5px 3px rgb(119, 172, 202);
+    }
+    button :hover{
+        background-color: blue;
+        transform: scale(1.3);
+
+    }
+    img{
+        box-shadow: 2px 3px 5px 3px gray;
+
+    }
+    .section3{
+        color: #fff;
+        margin-top: 10%;
+        
+        
+
+    }
+    .h1-section3{
+        color: #fff;
+        display: flex;
+        align-items: start;
+        margin-right: 2%;
+    }
+    article{
+        color: #fff;
+        text-align: center;
+        margin-top: 4%;
+    }
+    p{
+        color: #fff;
+    }
+    .article-video{
+        border: 1px solid #fff;
+    }
+    main{
+        color: #fff;
+    }
+    .h1-article-main{
+        color: #fff;
+    }
+    .article-main1{
+        text-align: center;
+        margin-top: 8%;
+    }
+    footer{
+        margin-top: 35%;
+        color: #ffffff;
+        width: 100%;
+        height: 5vh;
+        text-align: center;
+        font-size: 1rem;
+        margin-left: 0%;
+        background-color: #000000;
+    }
+
+    
+
+}
+
+
+/* punto de quiebre ara pantallas G*/
+@media screen and (min-width: 1466px){
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+    body::before{
+        content: "";
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background-image: url(https://wallpapercave.com/wp/wp11163143.jpg);
+        z-index: -1;
+        position: fixed;
+        background-size: cover;
+        background-position: center;
+        filter: blur(px);
+    }
+    .g1{
+        width: 8.333%;
+    }
+    .g-2{
+        width: 16.66%;
+    }
+    .g-3{
+        width:25% ;
+    }
+    .g-4{
+        width: 33.33%;
+
+    }
+    .g-5{
+        width: 43.666%;
+    }
+    .g-6{
+        width: 50%;
+
+    }
+    .g-7{
+        width: 58.33%;
+
+    }
+    .g-8{
+        width: 66.66%;
+
+    }
+    .g-9{
+        width: 75%;
+
+    }
+    .g-10{
+        width: 83.33%;
+
+    }
+    .g-11{
+        width: 91.66.33%;
+
+    }
+    .g-12{
+        width: 100%;
+
+    }
+   h1{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        
+    }
+    header{
+        display: flex;
+    }
+    .section1{
+        display: flex;
+    }
+    .section2{
+        display: flex;
+
+    }
+    nav{
+        width: 70%;
+        display: flex;
+        color: #ffffff;
+        
+    }
+    .ul-section2{
+        width: 100%;
+        height: 100%;
+        margin-top: 0%;
+        display: flex;
+        justify-content: space-evenly;
+        list-style: none;
+        align-items: center;
+    }
+    button{
+        background-color: rgb(17, 132, 226);
+        border-radius: 15px;
+        width: 50%;
+        height: 30%;
+        margin: auto;
+        color: #fff;
+        box-shadow: 2px 3px 5px 3px rgb(119, 172, 202);
+    }
+    button :hover{
+        background-color: blue;
+        transform: scale(1.3);
+
+    }
+    img{
+        box-shadow: 2px 3px 5px 3px gray;
+
+    }
+    .section3{
+        color: #fff;
+        margin-top: 10%;
+        
+        
+
+    }
+    .h1-section3{
+        color: #fff;
+        display: flex;
+        align-items: start;
+        margin-right: 2%;
+    }
+    article{
+        color: #fff;
+        text-align: center;
+        margin-top: 4%;
+    }
+    p{
+        color: #fff;
+    }
+    .article-video{
+        border: 1px solid #fff;
+    }
+    main{
+        color: #fff;
+    }
+    .h1-article-main{
+        color: #fff;
+    }
+    .article-main1{
+        text-align: center;
+        margin-top: 8%;
+    }
+    footer{
+        margin-top: 35%;
+        color: #ffffff;
+        width: 100%;
+        height: 5vh;
+        text-align: center;
+        font-size: 1rem;
+        margin-left: 0%;
+        background-color: #000000;
+    }
+
+    
+}  
